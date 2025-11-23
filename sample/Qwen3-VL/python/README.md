@@ -132,6 +132,8 @@ options:
 ```bash
 python qwen3_vl.py -m /models/BM1684X/qwen3-vl-4b-instruct_w4bf16_seq2048_bm1684x_1dev_20251026_141347.bmodel -c config/ -d 0
 ```
+python qwen3_vl.py \
+-m /data/workspace/znb-sophon-demo/sample/Qwen3-VL/models/BM1684X/qwen3-vl-8b-instruct_w4bf16_seq2048_bm1684x_1dev_20251026_145323.bmodel
 
 在Question: 处进行提问，例如：请描述图片中的内容。
 终端将打印FTL、TPS性能数据，并输出回答结果，接着可进一步对图片或者视频进行提问，输入q即可退出。

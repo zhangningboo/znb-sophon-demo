@@ -928,12 +928,13 @@ def main(args):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     # yapf: disable
-    parser.add_argument('-m', '--model_path', type=str, required=True,
-                        help='path to the bmodel file')
-    parser.add_argument('-c', '--config_path', type=str, default="../config",
+    parser.add_argument('-m', '--model_path', type=str,
+                        help='path to the bmodel file',
+                        default='/data/workspace/znb-sophon-demo/sample/Qwen3-VL/models/BM1684X/qwen3-vl-8b-instruct_w4bf16_seq2048_bm1684x_1dev_20251026_145323.bmodel')
+    parser.add_argument('-c', '--config_path', type=str, default="/data/workspace/znb-sophon-demo/sample/Qwen3-VL/python/config",
                         help='path to the processor file')
     parser.add_argument('-vr', '--video_ratio', type=float, default=0.25, help='Set video ratio, default is 0.25')
-    parser.add_argument('-d', '--devid', type=int, default=0, help='device ID to use')
+    parser.add_argument('-d', '--devid', type=int, default=2, help='device ID to use')
     parser.add_argument('-ll',
                         '--log_level',
                         type=str,
